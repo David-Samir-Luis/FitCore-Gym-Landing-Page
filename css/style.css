@@ -1,0 +1,378 @@
+body{
+   margin: 0;
+   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.container{
+   width: 75%;
+   margin: auto;
+}
+
+.clear-fix{
+   clear: both;
+}
+#hero{
+   padding-block: 80px;
+}
+.hero__content{
+   float: left;
+   width: 60%;
+}
+.hero__content h1{
+   font-size: 60px;
+   width: 80%;
+   margin-block: 0 24px;
+   
+}
+.hero__content p{
+   color: #4a5565;
+   font-size: 20px;
+   margin-block: 0 32px;
+   width: 90%;
+}
+.hero__content button{
+   font-size: 18px ;
+   padding-block: 16px;
+   padding-inline: 32px;
+   border-radius: 8px;
+}
+.hero__content .start{
+   background-color: black;
+   color: white;
+   margin-right: 16px;
+
+}
+.hero__content .Learn{
+   border: solid #d1d5dc;
+   background-color: transparent;
+   color: #364153;
+}
+.hero__img{
+   float: left;
+   width: 40%;
+   text-align: center;
+   padding-block: 25px;
+}
+.hero__img img{
+  width: 90%;
+border-radius: 16px;
+}
+
+#why-choose-us{
+   padding-block: 80px;
+}
+.title{  
+   text-align: center;
+   margin-bottom: 64px;
+}
+.title h2{
+font-size: 36px;
+margin-block:0 24px;
+}
+.title p{
+   color: #4a5565;
+   margin: 0 192px;  
+}
+.benefit-cards{
+   margin-bottom: 64px;
+}
+.card{
+   padding: 20px 10px;
+   text-align: center;
+   float:left;
+   width: 30%;
+   margin-right: 20px;
+   border-radius: 16px;
+}
+.card-1-bg{
+   background-color: #dbeafe;
+}
+.card-2-bg{
+   background-color: #d0fae5;
+}
+.card-3-bg{
+   background-color:#f3e8ff ;
+   margin-right: 0;
+}
+.card-3-bg p{
+   width: 90%;
+}
+.md-square{
+   width: 64px;
+   height: 48px;
+   margin: 0 auto 24px;  
+   border-radius: 12px;
+   padding-top: 16px;
+
+}
+.square-1-color{
+   background-color: #155dfc;
+}
+.square-2-color{
+   background-color: #096;
+}
+.square-3-color{
+   background-color: #9810fa;
+}
+.shape{
+   width: 32px;
+   height: 32px;
+   margin: auto;
+   background-color: #fff;
+}
+.sm-square{
+   border-radius: 8px;
+}
+.sm-circle{
+
+   border-radius: 50%;
+}
+.card p{
+   color: #364153;
+   font-size: 14px;
+}
+.content h3{
+   margin-block: 0 22px;
+   font-size: 30px;
+}
+.content h4{
+   margin-block: 0 7px;
+}
+.content p{
+   margin-block:0;
+   color: #4a5565;
+}
+.split_50{
+   float: left;
+   width: 48%;
+}
+.image{
+   margin-right: 35px;
+}
+.image img{
+   width: 100%;
+   border-radius: 12px;
+}
+.feature{
+   margin-bottom: 16px;
+   padding-left: 18px;
+   border-left: solid 4px black;
+}
+#testimonials{
+   background-color: #f9fafb;
+   padding-block: 80px;
+}
+.testimonials__title{
+   margin-bottom: 64px;
+   text-align: center;
+}
+.testimonials__title h2{
+   font-size: 36px;
+   margin-block: 0 24px;
+}
+.testimonials__title p{
+   font-size: 20px;
+   margin-block: 0;
+   color: #4a5565;
+}
+.testimonials__reviews{
+   margin-bottom: 64px;
+
+}
+.testimonials__card{
+   padding: 22px ;
+   width: 27%;
+   border-radius: 12px;
+   float: left;
+   margin-right: 25px;
+}
+.testimonials__card-1{
+   background-color: #eff6ff;
+   border: 1px solid #bedbff;
+}
+.testimonials__card-2{
+   background-color: #ecfdf5;
+   border: 1px solid #a4f4cf;
+}
+.testimonials__card-3{
+   background-color: #faf5ff;
+   border: 1px solid #e9d4ff;
+   margin-right: 0;
+
+}
+.testimonials__card__img{
+   width: 64px;
+   float: left;
+   margin-right: 16px;
+}
+
+.testimonials__card__img img{
+   height: 64px;
+   border-radius: 50%;
+}
+.testimonials__card__name{
+   width: 65%;
+   float: left;
+   padding-top: 10px;
+}
+.testimonials__card__name h4{
+   margin-block: 0;
+   font-size: 18px;
+}
+
+.testimonials__card__name span{
+   font-size: 16px;
+   color:#4a5565;
+}
+
+blockquote{
+   margin: 0;
+   color: #364153;
+}
+blockquote p{
+   margin-block: 24px 0;
+}
+.testimonials__statistics{
+   background-color:#f1f5f9;
+   padding-block: 48px;
+   border: 1px solid #e2e8f0;
+   border-radius: 16px;
+}
+.statistics__item{
+   width: 25%;
+   text-align: center;
+   float: left;
+}
+.statistics__item span{
+   display: block;
+}
+.statistics__value{
+   font-size: 36px;
+   font-weight: bold;
+   margin-bottom: 8px;
+}
+.statistics__text{
+   font-size: 16px;
+   color: #4a5565;
+}
+
+#membership-form{
+   padding-block: 80px;
+}
+.membership-form__title{
+   text-align: center;
+   margin-bottom: 48px;
+}
+.membership-form__title h2{
+   margin-block: 0 24px;
+}
+.membership-form__title p{
+   margin: 0 auto;
+   color: #4a5565;
+   width: 50%;
+}
+#membership-form form{
+   padding: 48px;
+   background-color: #f9fafb;
+   border-radius: 16px;
+   width: 75%;
+   margin:auto;
+}
+.form-group{
+   margin-bottom: 24px;
+}
+.name{
+   width: 50%;
+   float: left;
+}
+#membership-form label{
+   font-size: 18px;
+   margin-block: 0 12px;
+   color: #364153;
+   display: block;
+   font-weight: bold;
+}
+#membership-form input,
+#membership-form textarea,
+#membership-form select{
+   padding: 16px 0 16px 24px ;
+   font-size: 18px;
+   border: 1px solid #d1d5dc;
+   border-radius: 8px;
+   width: 92.5%;
+}
+#membership-form .name input{
+   width: 85%;
+}
+#membership-form .form__field{
+   margin-bottom: 24px;
+}
+#membership-form form select{
+   width: 95%;
+}
+#sub{
+   background-color: black;
+   color: white;
+   font-size: 20px;
+   padding-block: 16px;
+   width: 95.5%;
+   border-radius: 8px;
+}
+.policy{
+   text-align: center;
+   color: #4a5565;
+}
+
+#footer{
+   background-color: #101828;
+   color: #99a1af;
+   padding-block: 80px;
+}
+#footer h3,#footer h4,#footer h5{
+   color: white ;
+}
+#footer h5{
+   margin-block: 12px 4px;
+}
+
+#footer a{
+   text-decoration: none;
+   color: inherit;
+   margin-right: 12px;
+}
+.footer__content{
+   margin-bottom: 48px;
+}
+.footer-info{
+   width: 50%;
+   float: left;
+}
+.quick-links{
+   width: 25%;
+   float: left;
+}
+
+#footer .quick-links a{
+   display: block;
+   margin-bottom: 7px;
+}
+.contact-info{
+   width: 25%;
+   float: left;
+}
+.copyright{
+   padding-block: 48px;
+   border-top: 1px solid #364153;
+   font-size: 14px;
+}
+.copyright__left{
+   float: left;
+   width: 50%;
+}
+.copyright__right{
+   float: right;
+   width: 50%;
+}
+.copyright-links{
+margin-left: auto;
+width: fit-content;
+}
